@@ -1,0 +1,16 @@
+What we need to see:
+ Bachelor’s or master’s degree in computer science or computer engineering
+ Understanding of Software Development Life Cycle (SDLC), High-Performance Computing
+(HPC), and Software Testing Methodologies.
+ Have foundational knowledge of artiÅcial intelligence and machine learning concepts, with a
+passion for exploring their applications in various domains.
+ Ability to work with various teams to generate a solution for performance regression and be
+productive under tight schedules and have strong analytical skills with attention to detail.
+ Be able to apply existing skills to new situations. Break large problems into smaller problems
+and further triage diÇcult performance regressions.
+
+ You have experience writing test plans, test development, test automation, test execution
+and reporting in a production environment.
+ Programming Languages: Have experience programming and/or testing in C++/CUDA as well
+as scripting languages (Python, Perl, Shell)
+ Excellent communications skills, self-motivated and well organized.
