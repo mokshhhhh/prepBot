@@ -16,8 +16,8 @@ from reportlab.lib.colors import HexColor
 
 
 # LLM Configuration
-API_KEY = "AIzaSyBqO1hUyTGwKsF-qTqO0PuZIinTd0afxe8"
-MODEL_ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent"
+API_KEY = ""
+MODEL_ENDPOINT = ""
 
 
 def extract_text_from_pdf(pdf_path):
